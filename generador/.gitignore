@@ -1,0 +1,5 @@
+modelo/
+**/out/
+__pycache__/
+*.wav
+tiempos.json
