@@ -7,3 +7,6 @@
 | 03 | D.B. Cooper (EE. UU., 1971) | videos/03-db-cooper.mp4 | https://www.youtube.com/watch?v=F8SwymnH6eA |
 | 04 | Robo de la Mona Lisa (París, 1911) | videos/04-mona-lisa.mp4 | https://www.youtube.com/watch?v=pSUHik2Ijyc |
 | 05 | Robo del museo Isabella Stewart Gardner (Boston, 1990) | videos/05-museo-gardner.mp4 | https://www.youtube.com/watch?v=qHoNR3_40R0 |
+| 06 | Victor Lustig vende la Torre Eiffel (París, 1925) | videos/06-la-torre-eiffel.mp4 | https://www.youtube.com/watch?v=tbJejF4BA0I |
+| 07 | Robo del Museo Nacional de Antropología (México, 1985) | videos/07-museo-antropologia.mp4 | https://www.youtube.com/watch?v=YjnWT02oMVs |
+| 08 | Fuga de Alcatraz: Morris y los hermanos Anglin (EE. UU., 1962) | videos/08-fuga-de-alcatraz.mp4 | https://www.youtube.com/watch?v=q8y7fIWzd4o |
