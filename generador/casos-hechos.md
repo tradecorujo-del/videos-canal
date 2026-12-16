@@ -10,3 +10,6 @@
 | 06 | Victor Lustig vende la Torre Eiffel (París, 1925) | videos/06-la-torre-eiffel.mp4 | https://www.youtube.com/watch?v=tbJejF4BA0I |
 | 07 | Robo del Museo Nacional de Antropología (México, 1985) | videos/07-museo-antropologia.mp4 | https://www.youtube.com/watch?v=YjnWT02oMVs |
 | 08 | Fuga de Alcatraz: Morris y los hermanos Anglin (EE. UU., 1962) | videos/08-fuga-de-alcatraz.mp4 | https://www.youtube.com/watch?v=q8y7fIWzd4o |
+| 09 | Robo del Códice Calixtino, catedral de Santiago (España, 2011) | videos/09-codice-calixtino.mp4 | https://www.youtube.com/watch?v=cZvfUlk0ojU |
+| 10 | Robo de la Bóveda Verde de Dresde (Alemania, 2019) | videos/10-boveda-verde-dresde.mp4 | https://www.youtube.com/watch?v=ATgsxGgPpQA |
+| 11 | Charles Ponzi y el primer "esquema Ponzi" (Boston, EE. UU., 1920) | videos/11-esquema-ponzi.mp4 | https://www.youtube.com/watch?v=Ce83TonVYxY |
