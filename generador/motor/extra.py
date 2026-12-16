@@ -202,3 +202,24 @@ def label_box(c, x, y, txt, size=70, col=(1, 0.85, 0.15), tcol=OUT, s=1.0, rot=0
     rrect(c, -w / 2, -size * 0.85, w, size * 1.7, 24); fill_out(c, col, 9)
     text(c, txt, 0, 0, size, tcol, "Anton", 0)
     c.restore()
+
+def portada(c, t, l1, l2=None, col2=(1, 0.85, 0.15), y=250):
+    """Titular de portada: visible y legible DESDE EL FOTOGRAMA 0 del gancho (sin 'pop' desde la nada).
+    Ese fotograma es el que YouTube usa como portada. l1 en blanco, l2 (la palabra fuerte) en color.
+    Se encoge solo para no salirse. Mantener la zona 1150-1420 libre (subtítulos)."""
+    def fit(s, size):
+        c.select_font_face("Anton"); c.set_font_size(size)
+        w = c.text_extents(s)[4]
+        return size * min(1, 960 / max(w, 1))
+    s1 = fit(l1, 120)
+    s2 = fit(l2, 150) if l2 else 0
+    h = s1 * 1.25 + (s2 * 1.25 if l2 else 0) + 60
+    rgb(c, (0.05, 0.04, 0.1), 0.72); rrect(c, 30, y - 80, W - 60, h, 30); c.fill()
+    wob = math.sin(t * 6) * 0.012
+    c.save(); c.translate(W / 2, y - 80 + 30 + s1 * 0.6); c.rotate(wob)
+    text(c, l1, 0, 0, s1, (1, 1, 1), "Anton", 14)
+    c.restore()
+    if l2:
+        c.save(); c.translate(W / 2, y - 80 + 30 + s1 * 1.25 + s2 * 0.6); c.rotate(-wob)
+        text(c, l2, 0, 0, s2, col2, "Anton", 16)
+        c.restore()
