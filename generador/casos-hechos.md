@@ -13,3 +13,6 @@
 | 09 | Robo del Códice Calixtino, catedral de Santiago (España, 2011) | videos/09-codice-calixtino.mp4 | https://www.youtube.com/watch?v=cZvfUlk0ojU |
 | 10 | Robo de la Bóveda Verde de Dresde (Alemania, 2019) | videos/10-boveda-verde-dresde.mp4 | https://www.youtube.com/watch?v=ATgsxGgPpQA |
 | 11 | Charles Ponzi y el primer "esquema Ponzi" (Boston, EE. UU., 1920) | videos/11-esquema-ponzi.mp4 | https://www.youtube.com/watch?v=Ce83TonVYxY |
+| 12 | Robo de El Grito de Munch, Galería Nacional (Oslo, Noruega, 1994) | videos/12-el-grito.mp4 | https://www.youtube.com/watch?v=DXsBU1ki6OI |
+| 13 | Han van Meegeren, el falsificador de Vermeer que engañó a Göring (Países Bajos, 1945-1947) | videos/13-van-meegeren.mp4 | https://www.youtube.com/watch?v=bmsIekuaEJQ |
+| 14 | Robo del Banco Central de Fortaleza con túnel (Brasil, 2005) | videos/14-banco-central-fortaleza.mp4 | https://www.youtube.com/watch?v=xZpYfBMxsoY |
