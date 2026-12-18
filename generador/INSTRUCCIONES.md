@@ -39,6 +39,9 @@ Diagnóstico de los 11 primeros vídeos: los que se distribuyeron se quedaron en
 
 **Miniatura**: `motor/build.sh` guarda `out/portada.jpg` (el fotograma 0,4 s). YouTube solo deja poner miniaturas propias en Shorts a canales del Programa de Partners, y no se ven en el feed de Shorts, así que no hace falta subirla: basta con que el fotograma 0 sea bueno.
 
+## Voz de Nacho (18/12/2026)
+Los vídeos 18–22 usan la "voz de Nacho": `motor/voz_nacho.py` (em_alex más rápida, ~1,5 semitonos más aguda y con más compresión). Se activa con `VOZ=nacho motor/build.sh ...`. Primitivas nuevas en `motor/extra2.py` (`from extra2 import *`).
+
 ## Cómo se hace un vídeo
 1. Instala dependencias: `pip install --break-system-packages kokoro-onnx cairocffi soundfile`
 2. Descarga la voz Kokoro (una vez por sesión, ~350 MB), desde esta carpeta `generador/`:

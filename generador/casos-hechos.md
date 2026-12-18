@@ -19,3 +19,8 @@
 | 15 | Robo de los 300 millones de yenes, falso policía motorista (Tokio, Japón, 1968) | videos/15-trescientos-millones-de-yenes.mp4 | https://www.youtube.com/watch?v=FbgP6jZUm0U |
 | 16 | Gregor MacGregor y el país inventado de Poyais (Londres/Centroamérica, 1821-1826) | videos/16-el-pais-que-no-existia.mp4 | https://www.youtube.com/watch?v=mRr3av30OHM |
 | 17 | Stéphane Breitwieser, el ladrón de arte que no vendía (Francia/Suiza, 1995-2001) | videos/17-el-ladron-que-no-vendia.mp4 | https://www.youtube.com/watch?v=ZcZ4zcuLVII |
+| 18 | Boeing 727 robado en Luanda que nunca apareció (Angola, 2003) | videos/18-el-avion-que-desaparecio.mp4 | https://www.youtube.com/watch?v=FUcCc1kU5yk |
+| 19 | David Hahn, el "boy scout radiactivo" (Michigan, EE. UU., 1994) | videos/19-el-reactor-del-jardin.mp4 | https://www.youtube.com/watch?v=36rPqsohomw |
+| 20 | Albert Spaggiari y el túnel de la Société Générale (Niza, Francia, 1976) | videos/20-el-ladron-de-las-cloacas.mp4 | https://www.youtube.com/watch?v=Wt77INV9WlM |
+| 21 | Robo de Hatton Garden, la banda de abuelos (Londres, Reino Unido, 2015) | videos/21-los-abuelos-ladrones.mp4 | https://www.youtube.com/watch?v=HwaNgoHPpes |
+| 22 | Gran Robo del Tren y las huellas en el Monopoly (Inglaterra, 1963) | videos/22-el-monopoly-delator.mp4 | https://www.youtube.com/watch?v=IzLpSDmDrrA |
