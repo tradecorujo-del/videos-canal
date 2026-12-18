@@ -16,3 +16,6 @@
 | 12 | Robo de El Grito de Munch, Galería Nacional (Oslo, Noruega, 1994) | videos/12-el-grito.mp4 | https://www.youtube.com/watch?v=DXsBU1ki6OI |
 | 13 | Han van Meegeren, el falsificador de Vermeer que engañó a Göring (Países Bajos, 1945-1947) | videos/13-van-meegeren.mp4 | https://www.youtube.com/watch?v=bmsIekuaEJQ |
 | 14 | Robo del Banco Central de Fortaleza con túnel (Brasil, 2005) | videos/14-banco-central-fortaleza.mp4 | https://www.youtube.com/watch?v=xZpYfBMxsoY |
+| 15 | Robo de los 300 millones de yenes, falso policía motorista (Tokio, Japón, 1968) | videos/15-trescientos-millones-de-yenes.mp4 | https://www.youtube.com/watch?v=FbgP6jZUm0U |
+| 16 | Gregor MacGregor y el país inventado de Poyais (Londres/Centroamérica, 1821-1826) | videos/16-el-pais-que-no-existia.mp4 | https://www.youtube.com/watch?v=mRr3av30OHM |
+| 17 | Stéphane Breitwieser, el ladrón de arte que no vendía (Francia/Suiza, 1995-2001) | videos/17-el-ladron-que-no-vendia.mp4 | https://www.youtube.com/watch?v=ZcZ4zcuLVII |
