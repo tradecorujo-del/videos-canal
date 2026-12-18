@@ -3,7 +3,7 @@
 set -e
 M="$(cd "$(dirname "$0")" && pwd)"
 cd "$1"
-python3 -W ignore $M/voz.py
+if [ "$VOZ" = nacho ]; then python3 -W ignore $M/voz_nacho.py; else python3 -W ignore $M/voz.py; fi
 python3 $M/render.py
 python3 $M/mezcla.py "$3"
 cd out
