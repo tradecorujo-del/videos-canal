@@ -59,3 +59,6 @@ Los vídeos 18–22 usan la "voz de Nacho": `motor/voz_nacho.py` (em_alex más r
 8. Añade el caso a `casos-hechos.md` con el enlace de YouTube y haz commit + push.
 
 Si una subida falla por límite diario de Windsor.ai, no reintentes en bucle: deja el vídeo en `videos/`, apúntalo en `casos-hechos.md` como "pendiente de subir" y avisa en el resumen final.
+
+## Vídeos largos (19/12/2026)
+Motor horizontal 1920x1080 en `ejemplos/largo-tontos/` (`render_largo.py`, `escenas.py`, `voz_largo.py` = voz de Nacho algo más lenta, `mezcla_largo.py`, `miniatura.py`). Formato: ranking del menos al más, sin intro, capítulos con nombre, petición de like hacia el minuto 5–6, tontómetro en pantalla. Límite de subida de Windsor: 100 MB → codificar a 2 pasadas (~780 kbps vídeo). Usar el enlace raw con el SHA del commit (el de `main` tarda en actualizarse). La miniatura propia necesita el canal verificado (youtube.com/verify).
