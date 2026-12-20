@@ -1,0 +1,13 @@
+# Atlas Works (canal de megaingeniería, inglés)
+
+Canal: Atlas Works (UCNLgMhnY9fdivmEhq32OWyA). Conexión de subida: Composio YouTube, cuenta `youtube_social-domoid` (la otra, `youtube_strad-wraf`, es EDG_Corsa).
+
+Flujo usado (20/12/2026):
+1. Guion en `vN_tema/script.md` (escenas: `IMG:` prompts + `TEXT:` narración). Fórmula: escena con fecha/lugar, 3 preguntas, número ancla, CTA corto, giro prometido a mitad, vuelta al número, pregunta final para comentarios.
+2. Voz: ElevenLabs Liam `TX3LPaxmHKxFdv7VOQHJ` (multilingual v2, stability 0.4, similarity 0.8, style 0.3, seed 42), una llamada por escena desde el workbench de Composio.
+3. Imágenes: MiniMax image-01 16:9 (~1 imagen cada 5 s), máx. ~4 llamadas en paralelo (límite por minuto).
+4. `render.py vN_tema` (Ken Burns + fundidos + cifras de `overlays.json`) y `assemble.py vN_tema` (narración + música ambiente generada).
+5. Final: x264 crf 23, maxrate 2600k, loudnorm -15 LUFS → ~90 MB (cabe en GitHub).
+6. Subida: workbench descarga el raw por SHA → `upload_local_file` → `YOUTUBE_MULTIPART_UPLOAD_VIDEO` (categoría 28, privado). Miniatura propia requiere canal verificado.
+
+Vídeos: 01 Huajiang (https://youtu.be/0iV3s8PIt3E), 02 The Line (https://youtu.be/RCvLQR-5R1Q), subidos en privado.
