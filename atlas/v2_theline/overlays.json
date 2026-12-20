@@ -1,0 +1,56 @@
+{
+ "v2_00": {
+  "big": "170 km",
+  "small": "500 m TALL \u00b7 9 MILLION PEOPLE",
+  "at": 15.0,
+  "len": 5.0
+ },
+ "v2_01": {
+  "big": "2.4 km",
+  "small": "OF THE ORIGINAL 170 km",
+  "at": 11.96,
+  "len": 5.0
+ },
+ "v2_04": {
+  "big": "$500 BILLION",
+  "small": "NEOM \u00b7 ANNOUNCED 2017",
+  "at": 20.11,
+  "len": 5.0
+ },
+ "v2_07": {
+  "big": "\u2248 260,000",
+  "small": "PEOPLE PER km\u00b2",
+  "at": 7.28,
+  "len": 5.0
+ },
+ "v2_13": {
+  "big": "$8.8 TRILLION",
+  "small": "REPORTED INTERNAL ESTIMATE (WSJ)",
+  "at": 27.78,
+  "len": 5.0
+ },
+ "v2_16": {
+  "big": "$4.7 BILLION",
+  "small": "TROJENA CONTRACT TERMINATED",
+  "at": 6.3,
+  "len": 5.0
+ },
+ "v2_17": {
+  "big": "$16 BILLION",
+  "small": "TO CANCEL CONTRACTS (SEMAFOR)",
+  "at": 10.31,
+  "len": 5.0
+ },
+ "v2_20": {
+  "big": "600 t / DAY",
+  "small": "GREEN HYDROGEN \u00b7 EXPORTS FROM 2027",
+  "at": 18.63,
+  "len": 5.0
+ },
+ "v2_22": {
+  "big": "2.4 / 170",
+  "small": "KILOMETERS",
+  "at": 3.55,
+  "len": 5.0
+ }
+}

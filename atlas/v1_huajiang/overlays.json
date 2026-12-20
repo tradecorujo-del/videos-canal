@@ -1,0 +1,56 @@
+{
+ "v1_00": {
+  "big": "625 m",
+  "small": "DECK TO RIVER \u00b7 WORLD RECORD",
+  "at": 17.25,
+  "len": 5.0
+ },
+ "v1_01": {
+  "big": "2 h \u2192 2 min",
+  "small": "CROSSING THE CANYON",
+  "at": 10.7,
+  "len": 5.0
+ },
+ "v1_02": {
+  "big": "3 YEARS",
+  "small": "\u2248 $280 MILLION",
+  "at": 17.32,
+  "len": 5.0
+ },
+ "v1_08": {
+  "big": "565 m",
+  "small": "DUGE BRIDGE \u00b7 PREVIOUS RECORD",
+  "at": 14.2,
+  "len": 5.0
+ },
+ "v1_09": {
+  "big": "\u2248 290 m",
+  "small": "ROYAL GORGE BRIDGE \u00b7 1929",
+  "at": 7.41,
+  "len": 5.0
+ },
+ "v1_11": {
+  "big": "1,420 m",
+  "small": "MAIN SPAN",
+  "at": 9.08,
+  "len": 5.0
+ },
+ "v1_15": {
+  "big": "93 \u00d7 215 t",
+  "small": "STEEL TRUSS SEGMENTS",
+  "at": 1.52,
+  "len": 5.0
+ },
+ "v1_20": {
+  "big": "3.3 MILLION",
+  "small": "VISITORS IN ITS FIRST 11 MONTHS",
+  "at": 15.74,
+  "len": 5.0
+ },
+ "v1_23": {
+  "big": "625",
+  "small": "METERS ABOVE THE RIVER",
+  "at": 2.6,
+  "len": 5.0
+ }
+}

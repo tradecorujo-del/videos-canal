@@ -5,7 +5,9 @@
   "imgs": [
    "cinematic dawn shot of a colossal steel suspension bridge spanning a deep misty karst canyon in Guizhou China, tiny car on the deck, river far below, photorealistic, 16:9",
    "dramatic view looking straight down from a bridge deck into a 600 meter deep green canyon with a thin river at the bottom, vertigo, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 26.09102
  },
  {
   "id": "v1_01",
@@ -13,7 +15,9 @@
   "imgs": [
    "two remote mountain villages on opposite sides of a giant gorge, winding switchback road descending into the canyon, photorealistic aerial",
    "old narrow winding mountain road with hairpin turns in a Chinese karst canyon, a small truck on it, photorealistic"
-  ]
+  ],
+  "n": 4,
+  "dur": 18.750612
  },
  {
   "id": "v1_02",
@@ -21,7 +25,9 @@
   "imgs": [
    "side by side scale comparison illustration, a suspension bridge deck at 625 meters next to a tall skyscraper of similar height, clean infographic style, dark background",
    "Eiffel Tower silhouette stacked twice next to a canyon bridge height marker, infographic, dark background"
-  ]
+  ],
+  "n": 5,
+  "dur": 23.504898
  },
  {
   "id": "v1_03",
@@ -29,14 +35,18 @@
   "imgs": [
    "engineers in hard hats looking at a giant canyon at sunset with blueprints, photorealistic",
    "dark moody shot of a deep canyon with strong wind blowing clouds through it, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 28.050204
  },
  {
   "id": "v1_04",
   "text": "If you love the stories behind the structures that should not exist, subscribe to Atlas Works. Now, let's go down into the canyon.",
   "imgs": [
    "subscribe style shot, majestic megastructure at golden hour, no text, photorealistic"
-  ]
+  ],
+  "n": 2,
+  "dur": 8.406122
  },
  {
   "id": "v1_05",
@@ -44,7 +54,9 @@
   "imgs": [
    "aerial photo of Guizhou karst landscape, endless cone shaped green limestone mountains with deep valleys, mist, photorealistic",
    "map style illustration of southwest China highlighting Guizhou province mountains, stylized, dark background"
-  ]
+  ],
+  "n": 6,
+  "dur": 29.356327
  },
  {
   "id": "v1_06",
@@ -52,7 +64,9 @@
   "imgs": [
    "rural Guizhou village with traditional wooden houses on a steep mountainside, morning fog, photorealistic",
    "farmer carrying goods on a mountain path, karst peaks behind, photorealistic, documentary style"
-  ]
+  ],
+  "n": 5,
+  "dur": 24.706531
  },
  {
   "id": "v1_07",
@@ -60,7 +74,9 @@
   "imgs": [
    "modern highway with tunnels and viaducts cutting through karst mountains in China, aerial, photorealistic",
    "many tall bridges over deep valleys in Guizhou, aerial montage feel, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 28.128571
  },
  {
   "id": "v1_08",
@@ -68,7 +84,9 @@
   "imgs": [
    "older cable-stayed bridge high above a river gorge in Guizhou, photorealistic",
    "timeline infographic of world's highest bridges with record heights, dark background, clean design"
-  ]
+  ],
+  "n": 5,
+  "dur": 24.837142999999998
  },
  {
   "id": "v1_09",
@@ -76,7 +94,9 @@
   "imgs": [
    "Royal Gorge suspension bridge in Colorado over a narrow canyon, vintage photo style",
    "Millau viaduct in France above clouds, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 27.893469
  },
  {
   "id": "v1_10",
@@ -84,7 +104,9 @@
   "imgs": [
    "engineers studying a 3D model of a suspension bridge across a canyon on a large screen, photorealistic office",
    "diagram of suspension bridge parts, towers, main cables, hangers and deck truss, clean technical illustration, dark background"
-  ]
+  ],
+  "n": 6,
+  "dur": 28.102449
  },
  {
   "id": "v1_11",
@@ -92,7 +114,9 @@
   "imgs": [
    "tall concrete bridge tower under construction on a cliff edge with cranes, photorealistic",
    "view from the top of a bridge tower down into a canyon, construction workers with harnesses, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 28.833878
  },
  {
   "id": "v1_12",
@@ -100,7 +124,9 @@
   "imgs": [
    "massive concrete anchorage block for suspension bridge cables built into a mountain, photorealistic construction",
    "steel cable strands entering a concrete anchorage chamber, industrial close-up, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 28.938367
  },
  {
   "id": "v1_13",
@@ -108,14 +134,18 @@
   "imgs": [
    "wind streaks and clouds rushing through a narrow canyon, dramatic, photorealistic",
    "bridge deck model being tested in a wind tunnel with smoke lines, laboratory, photorealistic"
-  ]
+  ],
+  "n": 7,
+  "dur": 34.215102
  },
  {
   "id": "v1_14",
   "text": "That is why the deck of the Huajiang bridge is not a flat slab. It is a deep steel truss, an open lattice of beams that lets wind pass through instead of pushing against a solid wall. It is heavier and more complex, but it is far more stable. And that choice created the biggest challenge of the entire project: how do you put twenty-one thousand tons of steel into the sky?",
   "imgs": [
    "deep steel truss bridge girder segment, open lattice structure, photorealistic close-up"
-  ]
+  ],
+  "n": 5,
+  "dur": 24.758776
  },
  {
   "id": "v1_15",
@@ -123,7 +153,9 @@
   "imgs": [
    "giant 215 ton steel bridge truss segment hanging from cables high above a canyon, workers watching, photorealistic dramatic",
    "overhead cable crane system stretched across a canyon carrying a huge steel section, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 25.725306
  },
  {
   "id": "v1_16",
@@ -131,14 +163,18 @@
   "imgs": [
    "satellite positioning antenna on a steel bridge segment, engineer with tablet, photorealistic",
    "workers bolting two steel truss segments together high above a canyon, harnesses, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 29.800408
  },
  {
   "id": "v1_17",
   "text": "Then came the moment the final segment, the closure piece, joined the two halves of the deck. From then on, there was a continuous steel road from one rim of the canyon to the other. But a road in the sky is not finished when it is connected. It has to prove that it will not move.",
   "imgs": [
    "the last steel segment closing the gap in the middle of a suspension bridge, celebration, photorealistic"
-  ]
+  ],
+  "n": 3,
+  "dur": 16.582449
  },
  {
   "id": "v1_18",
@@ -146,7 +182,9 @@
   "imgs": [
    "dozens of heavy trucks parked in rows on a new bridge deck for a load test, aerial, photorealistic",
    "engineers monitoring sensor data on laptops inside a bridge control room, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 30.740816
  },
  {
   "id": "v1_19",
@@ -154,7 +192,9 @@
   "imgs": [
    "glass sightseeing walkway hanging under a bridge deck high above a canyon, tourists, photorealistic",
    "glass elevator climbing a bridge tower with a canyon view, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 23.400408
  },
  {
   "id": "v1_20",
@@ -162,7 +202,9 @@
   "imgs": [
    "bungee jumper leaping from a huge bridge over a canyon, photorealistic, dramatic",
    "crowds of tourists taking photos on a viewing platform of a mega bridge, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 25.490204
  },
  {
   "id": "v1_21",
@@ -170,14 +212,18 @@
   "imgs": [
    "busy rural market with fresh produce and delivery trucks in a mountain town, photorealistic",
    "new expressway connecting mountain towns at sunset, light trails, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 27.057551
  },
  {
   "id": "v1_22",
   "text": "Of course, not everyone agrees. Critics point out that some of China's infrastructure has been built faster than demand, and that local governments have taken on heavy debts to pay for roads and bridges. Supporters reply that in a place like Guizhou, connection is exactly what made growth possible. Both things can be true. What is not up for debate is the engineering.",
   "imgs": [
    "split screen, an old western suspension bridge under repair versus a brand new Chinese mega bridge, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 23.94898
  },
  {
   "id": "v1_23",
@@ -185,13 +231,17 @@
   "imgs": [
    "the huge suspension bridge at night lit up over a dark canyon, stars above, photorealistic",
    "close-up of the steel truss and main cable at night, dramatic lighting, photorealistic"
-  ]
+  ],
+  "n": 6,
+  "dur": 30.871429
  },
  {
   "id": "v1_24",
   "text": "Six hundred and twenty-five meters. Two minutes instead of two hours. Three years instead of a lifetime. So now I want to know what you think. Would you walk on that glass floor, six hundred meters above the river, or would you stay in the car? Tell me in the comments. And subscribe to Atlas Works, because in the next video we are going to a project that tried to be even bigger, and failed.",
   "imgs": [
    "cars crossing the giant bridge at sunrise above clouds, cinematic, photorealistic"
-  ]
+  ],
+  "n": 5,
+  "dur": 25.02
  }
 ]
