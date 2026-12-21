@@ -42,10 +42,10 @@ python3 largos/assemble.py /home/claude/work/<proyecto>    # voz + música ambie
 Prueba antes una escena con cifra (`render.py <proy> e18`) y mira un fotograma. Con los 2 vídeos en paralelo tarda ~25 min.
 Final: `ffmpeg -i master.mp4 -c:v libx264 -preset veryfast -crf 23 -maxrate 2600k -bufsize 5200k -af loudnorm=I=-15:TP=-1.5 -c:a aac -b:a 160k -movflags +faststart final.mp4` (<100 MB).
 
-## 4. Publicar
+## 4. Publicar (el usuario quiere TODOS los vídeos públicos a las 14:30 hora de España)
 - Copiar a `videos/NN-nombre.mp4` (EDG, numeración de casos-hechos) o `atlas/videos/NN-nombre.mp4` (Atlas), commit + push.
-- **EDG_Corsa**: Windsor.ai, conector `youtube`, cuenta `199851`, acción `upload_video` con `video_url` = raw con SHA, `privacy_status: "private"` + `publish_at` (18:00 hora de España), `category_id "24"`, `made_for_kids false`.
-- **Atlas Works**: Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` con la cuenta `youtube_social-domoid` (¡no la otra, que es EDG_Corsa!), `categoryId "28"`, `privacyStatus "public"`. El archivo se sube desde el workbench: descargar el raw por SHA → `upload_local_file` → usar su `s3key`.
+- **EDG_Corsa**: Windsor.ai, conector `youtube`, cuenta `199851`, acción `upload_video` con `video_url` = raw con SHA, `privacy_status: "private"` + `publish_at` (**14:30 hora de España**, `AAAA-MM-DDT14:30:00+01:00`), `category_id "24"`, `made_for_kids false`.
+- **Atlas Works**: Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` con la cuenta `youtube_social-domoid` (¡no la otra, que es EDG_Corsa!), `categoryId "28"`, `privacyStatus "private"`, y añade el ID del vídeo (una línea) a `largos/atlas-pendientes.txt` (commit + push). Una tarea programada diaria a las 14:30 lo hace público con `YOUTUBE_UPDATE_VIDEO` y vacía el archivo (Composio no deja programar `publishAt`). El archivo se sube desde el workbench: descargar el raw por SHA → `upload_local_file` → usar su `s3key`.
 - Título ≤ 70 caracteres con gancho + cifra; descripción con 2–3 frases, capítulos no hacen falta, 3–5 hashtags; 10–15 etiquetas.
 - Anotar el vídeo en `generador/casos-hechos.md` (EDG) o en la lista de abajo (Atlas), commit + push.
 
