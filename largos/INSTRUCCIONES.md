@@ -52,3 +52,5 @@ Final: `ffmpeg -i master.mp4 -c:v libx264 -preset veryfast -crf 23 -maxrate 2600
 ## Vídeos hechos con este flujo
 | Fecha | Canal | Tema | Archivo | YouTube |
 |---|---|---|---|---|
+| 21/12/2026 | EDG_Corsa | El ladrón del whisky (Attila Ambrus) — 6:15 | videos/27-el-ladron-del-whisky.mp4 | https://www.youtube.com/watch?v=ZHpr1hXymcI |
+| 21/12/2026 | Atlas Works | Rogfast, el túnel submarino más profundo — 6:45 | atlas/videos/03-rogfast-deepest-tunnel.mp4 | https://youtu.be/vVjMFWU6bOk |

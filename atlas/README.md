@@ -11,3 +11,4 @@ Flujo usado (20/12/2026):
 6. Subida: workbench descarga el raw por SHA → `upload_local_file` → `YOUTUBE_MULTIPART_UPLOAD_VIDEO` (categoría 28, privado). Miniatura propia requiere canal verificado.
 
 Vídeos: 01 Huajiang (https://youtu.be/0iV3s8PIt3E), 02 The Line (https://youtu.be/RCvLQR-5R1Q), subidos en privado.
+03 Rogfast (https://youtu.be/vVjMFWU6bOk), público 21/12/2026. Desde el 21/12 el flujo diario está en ../largos/INSTRUCCIONES.md.
