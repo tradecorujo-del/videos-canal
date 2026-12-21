@@ -1,0 +1,44 @@
+{
+ "a00": {
+  "big": "392 m",
+  "small": "BELOW SEA LEVEL",
+  "at": 4.79,
+  "len": 5.0
+ },
+ "a01": {
+  "big": "27 km",
+  "small": "LONGEST UNDERSEA ROAD TUNNEL",
+  "at": 4.24,
+  "len": 5.0
+ },
+ "a09": {
+  "big": "≈ 40×",
+  "small": "SURFACE WATER PRESSURE",
+  "at": 8.28,
+  "len": 5.0
+ },
+ "a13": {
+  "big": "NOK 16.8 BILLION",
+  "small": "APPROVED BUDGET (2017)",
+  "at": 7.8,
+  "len": 5.0
+ },
+ "a15": {
+  "big": "NOK 24.8 BILLION",
+  "small": "REVISED BUDGET (2020)",
+  "at": 5.3,
+  "len": 5.0
+ },
+ "a17": {
+  "big": "≈ 40 MIN",
+  "small": "SAVED STAVANGER ↔ BERGEN",
+  "at": 8.4,
+  "len": 5.0
+ },
+ "a18": {
+  "big": "2033",
+  "small": "PLANNED OPENING",
+  "at": 3.41,
+  "len": 5.0
+ }
+}
