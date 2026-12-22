@@ -1,0 +1,74 @@
+{
+ "a00": {
+  "big": "500 m",
+  "small": "AND ONLY HALFWAY",
+  "at": 7.38,
+  "len": 5.0
+ },
+ "a01": {
+  "big": "1,000 m+",
+  "small": "FIRST KILOMETRE-TALL BUILDING",
+  "at": 4.79,
+  "len": 5.0
+ },
+ "a02": {
+  "big": "2013",
+  "small": "CONSTRUCTION BEGINS",
+  "at": 4.02,
+  "len": 5.0
+ },
+ "a09": {
+  "big": "DEEP PILES",
+  "small": "INTO WEAK CORAL ROCK",
+  "at": 4.81,
+  "len": 5.0
+ },
+ "a10": {
+  "big": "FLOOR 63",
+  "small": "EARLY 2018",
+  "at": 8.53,
+  "len": 5.0
+ },
+ "a12": {
+  "big": "FROZEN",
+  "small": "FOR YEARS",
+  "at": 5.48,
+  "len": 5.0
+ },
+ "a13": {
+  "big": "2019 → 2020",
+  "small": "MISSED OPENING DATES",
+  "at": 9.04,
+  "len": 5.0
+ },
+ "a14": {
+  "big": "JAN 2025",
+  "small": "CONSTRUCTION RESTARTS",
+  "at": 9.92,
+  "len": 5.0
+ },
+ "a16": {
+  "big": "244,000 m²",
+  "small": "OF FLOOR SPACE",
+  "at": 4.7,
+  "len": 5.0
+ },
+ "a19": {
+  "big": "57",
+  "small": "ELEVATORS",
+  "at": 3.7,
+  "len": 5.0
+ },
+ "a22": {
+  "big": "AUG 2028",
+  "small": "TARGET COMPLETION",
+  "at": 2.51,
+  "len": 5.0
+ },
+ "a23": {
+  "big": "1,000 m",
+  "small": "ON TIME, OR DELAYED AGAIN?",
+  "at": 13.17,
+  "len": 5.0
+ }
+}
