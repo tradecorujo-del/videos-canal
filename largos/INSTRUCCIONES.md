@@ -54,3 +54,5 @@ Final: `ffmpeg -i master.mp4 -c:v libx264 -preset veryfast -crf 23 -maxrate 2600
 |---|---|---|---|---|
 | 21/12/2026 | EDG_Corsa | El ladrón del whisky (Attila Ambrus) — 6:15 | videos/27-el-ladron-del-whisky.mp4 | https://www.youtube.com/watch?v=ZHpr1hXymcI |
 | 21/12/2026 | Atlas Works | Rogfast, el túnel submarino más profundo — 6:45 | atlas/videos/03-rogfast-deepest-tunnel.mp4 | https://youtu.be/vVjMFWU6bOk |
+| 22/12/2026 | EDG_Corsa | Robo de las joyas del Louvre (2025) — 6:27 | videos/30-las-joyas-del-louvre.mp4 | https://www.youtube.com/watch?v=ecAM028qMVQ |
+| 22/12/2026 | Atlas Works | Jeddah Tower, la torre de 1 km que vuelve a crecer — 5:45 | atlas/videos/04-jeddah-tower.mp4 | PENDIENTE DE SUBIR: Composio devolvió 429 (cuota diaria 'Video Uploads per day' del proyecto agotada). Título previsto: "Why Saudi Arabia Is Building a 1,000 Metre Tower (Again)", categoría 28 |
