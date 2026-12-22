@@ -12,3 +12,4 @@ Flujo usado (20/12/2026):
 
 Vídeos: 01 Huajiang (https://youtu.be/0iV3s8PIt3E), 02 The Line (https://youtu.be/RCvLQR-5R1Q), subidos en privado.
 03 Rogfast (https://youtu.be/vVjMFWU6bOk), público 21/12/2026. Desde el 21/12 el flujo diario está en ../largos/INSTRUCCIONES.md.
+04 Jeddah Tower (https://www.youtube.com/watch?v=kWIeUhrfl8Y), subido por Windsor (cuenta 246400) y programado 22/12/2026 14:30.
