@@ -1,0 +1,594 @@
+{
+ "edg_gelsenkirchen": {
+  "tts": [
+   {
+    "id": "e00",
+    "text": "Lunes, veintinueve de diciembre de dos mil veinticinco. Son casi las cuatro de la madrugada en Gelsenkirchen, una ciudad del oeste de Alemania. Salta una alarma de incendios en una sucursal bancaria. Llegan los bomberos y la policía. No hay fuego."
+   },
+   {
+    "id": "e01",
+    "text": "Lo que encuentran en el sótano es otra cosa. Un agujero redondo atravesando un muro de hormigón. Y detrás, la cámara acorazada del banco... completamente vaciada."
+   },
+   {
+    "id": "e02",
+    "text": "Más de tres mil cajas de seguridad, forzadas una a una. Los ladrones habían tenido el banco para ellos solos durante las fiestas de Navidad. Y nadie se dio cuenta."
+   },
+   {
+    "id": "e03",
+    "text": "Hoy vamos a responder tres preguntas. ¿Cómo se entra en la cámara acorazada de un banco sin que suene ni una sola alarma? ¿Cuánto se llevaron de verdad? Y la que todavía no tiene respuesta: ¿quién lo hizo?"
+   },
+   {
+    "id": "e04",
+    "text": "Para entenderlo hay que mirar el calendario. En dos mil veinticinco, Nochebuena cayó en miércoles. Después venían los dos días festivos de Navidad en Alemania... y luego el fin de semana. El banco iba a estar cerrado varios días seguidos. Para unos ladrones pacientes, era la ventana perfecta."
+   },
+   {
+    "id": "e05",
+    "text": "La sucursal está en Buer, un barrio de Gelsenkirchen. Pegado al edificio hay un aparcamiento subterráneo. Y desde ese aparcamiento, una puerta de emergencia da al interior del banco. Una puerta que, en teoría, no se puede abrir desde fuera."
+   },
+   {
+    "id": "e06",
+    "text": "Pero alguien la había manipulado. La policía comprobó después que la puerta ya no cerraba bien. Así, los ladrones pudieron pasar del aparcamiento al banco sin forzar nada. ¿Quién la manipuló? Esa sigue siendo una de las grandes preguntas del caso."
+   },
+   {
+    "id": "e07",
+    "text": "Dentro, llegaron a un cuarto de archivo, justo al lado de la cámara acorazada. Allí montaron una perforadora industrial. De esas que se usan en obras para atravesar hormigón."
+   },
+   {
+    "id": "e08",
+    "text": "Y perforaron. Un agujero de unos cuarenta centímetros de diámetro, atravesando el grueso muro. No en cualquier sitio: justo en el punto exacto para caer dentro de la sala de las cajas de seguridad."
+   },
+   {
+    "id": "e09",
+    "text": "Si este tipo de historias te gustan, suscríbete a EDG Corsa. Cada semana traemos un golpe real, sin inventos. Y ahora, entramos en la cámara."
+   },
+   {
+    "id": "e10",
+    "text": "El banco tenía un sistema informático que registra cada vez que se abre una caja de seguridad, con llave o a la fuerza. Y ese registro dice algo escalofriante. Las cajas empezaron a abrirse el sábado veintisiete de diciembre, a las once menos cuarto de la mañana."
+   },
+   {
+    "id": "e11",
+    "text": "La última apertura registrada fue ese mismo día, a las tres menos cuarto de la tarde. Unas cuatro horas. La policía nunca ha aclarado si de verdad abrieron todas en ese tiempo... o si el sistema simplemente dejó de registrar."
+   },
+   {
+    "id": "e12",
+    "text": "Y aquí viene el primer detalle increíble. Ese mismo sábado ya había saltado la alarma de incendios. Llegaron los servicios de emergencia, revisaron... y no encontraron nada raro. Se fueron. ¿Seguían los ladrones dentro en ese momento? Nadie lo sabe."
+   },
+   {
+    "id": "e13",
+    "text": "Mientras tanto, testigos contaron después que vieron a varios hombres cargando bolsas grandes en el aparcamiento durante el fin de semana. Y las cámaras grabaron a encapuchados en un coche robado: un Audi RS seis negro, con matrículas falsas."
+   },
+   {
+    "id": "e14",
+    "text": "Hay más. Según los investigadores, los vídeos muestran que los ladrones también usaron la entrada normal de clientes, en horario de apertura. A veces incluso con la cara tapada. Y nadie sospechó."
+   },
+   {
+    "id": "e15",
+    "text": "Antes de irse, los ladrones contaminaron la cámara con distintos productos químicos. ¿El objetivo? Borrar huellas y ADN. Y la sala quedó sembrada de objetos por el suelo. El ministro del Interior regional, Herbert Reul, dijo literalmente que parecía un vertedero."
+   },
+   {
+    "id": "e16",
+    "text": "Y el lunes, la alarma sonó por segunda vez. Esta vez sí, la policía encontró el agujero. Pero los ladrones llevaban casi dos días de ventaja."
+   },
+   {
+    "id": "e17",
+    "text": "Ahora, la pregunta del dinero. Al principio, la policía calculó entre diez y noventa millones de euros. Pero hay un problema: ni el propio banco sabe qué había dentro. Cada cliente mete en su caja lo que quiere. Dinero en efectivo, oro, joyas."
+   },
+   {
+    "id": "e18",
+    "text": "Casi un año después, la policía dio una cifra nueva: unos ciento cincuenta millones de euros. Es lo que han reclamado las más de tres mil víctimas. Uno de los mayores robos de la historia reciente de Alemania."
+   },
+   {
+    "id": "e19",
+    "text": "Para muchas de esas víctimas es una pesadilla. Cada caja estaba asegurada por el banco solo hasta diez mil trescientos euros. Una mujer contó en el juicio que guardaba casi cuatrocientos mil euros, el dinero de la venta de su piso. Su jubilación entera."
+   },
+   {
+    "id": "e20",
+    "text": "Cientos de clientes han demandado al banco. Y hace solo unos días, en diciembre de dos mil veintiséis, salió a la luz un informe pericial encargado por la policía y la fiscalía. Su conclusión: en la sala de las cajas no había vigilancia electrónica contra intrusos. Ni detector capaz de avisar de que estaban perforando el muro."
+   },
+   {
+    "id": "e21",
+    "text": "Según ese informe, había dos cámaras en la sala... que no grababan. Y los ladrones las taparon. El banco lo niega y asegura que su seguridad cumplía los estándares del sector. Los tribunales tendrán la última palabra."
+   },
+   {
+    "id": "e22",
+    "text": "¿Y los ladrones? Un año después, nadie ha sido detenido. La policía tiene unas trescientas pistas: huellas de dedos, de zapatos, cabellos. Y está convencida de que alguna es de ellos. El jefe de la policía científica, a punto de jubilarse, lo resume así: no sé si en primavera, en verano o en otoño... pero los vamos a pillar."
+   },
+   {
+    "id": "e23",
+    "text": "Recapitulemos. Una puerta manipulada. Un agujero de cuarenta centímetros. Más de tres mil cajas vacías. Ciento cincuenta millones de euros reclamados. Y una banda que sigue libre."
+   },
+   {
+    "id": "e24",
+    "text": "Así que te pregunto: ¿crees que fue un golpe de profesionales que nunca caerán... o que alguien de dentro les abrió la puerta? Te leo en los comentarios."
+   }
+  ],
+  "img": [
+   {
+    "id": "e00_0",
+    "prompt": "quiet German town street at night in winter, a small savings bank branch building with fire trucks and police cars outside, blue lights, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e00_1",
+    "prompt": "firefighters with flashlights walking into a dark bank lobby at night, smoke-free, puzzled faces, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e01_0",
+    "prompt": "perfectly round hole drilled through a thick concrete wall in a basement, flashlight beam shining through, dust on the floor, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e01_1",
+    "prompt": "bank vault room in chaos, hundreds of open metal safe deposit boxes, papers and empty boxes piled on the floor, police officers shocked, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e02_0",
+    "prompt": "wall of hundreds of small metal safe deposit boxes all pried open with their doors bent, cartoon, dramatic light, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e02_1",
+    "prompt": "Christmas lights and a decorated tree outside a closed bank on a snowy evening, calm and empty street, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e03_0",
+    "prompt": "cartoon detective corkboard with a map of a German town, photos of a bank, a car and a drill, red strings and question marks, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e03_1",
+    "prompt": "silhouette of a masked thief carrying heavy bags through a dark parking garage, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e04_0",
+    "prompt": "big wall calendar of December with days 24 to 28 circled in red marker, cartoon, cozy room, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e04_1",
+    "prompt": "closed bank branch with the shutters down during snowy Christmas holidays, nobody around, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e05_0",
+    "prompt": "modern bank branch building next to a multi-storey underground parking garage entrance, winter, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e05_1",
+    "prompt": "grey metal emergency exit door in a concrete parking garage, a green exit sign above it, dim light, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e06_0",
+    "prompt": "close-up of a door latch tampered with so it does not close completely, gloved hand, cartoon, suspenseful, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e06_1",
+    "prompt": "shadowy figures slipping through a slightly open metal door from a parking garage into a corridor, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e07_0",
+    "prompt": "cramped archive room with shelves of folders, a heavy industrial core drilling machine mounted against a concrete wall, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e07_1",
+    "prompt": "thieves in dark clothes and masks setting up a large drilling rig, work lamps, dust, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e08_0",
+    "prompt": "diamond core drill cutting a round hole through a thick reinforced concrete wall, sparks and dust, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e08_1",
+    "prompt": "view from inside a vault as a round hole breaks through the wall and a flashlight beam enters, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e09_0",
+    "prompt": "cozy cartoon scene of a detective reading case files under a desk lamp, rain on the window, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e10_0",
+    "prompt": "computer screen in a dark bank office showing a long log list scrolling, glowing in the dark, cartoon, no readable text, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e10_1",
+    "prompt": "clock on a vault wall showing a quarter to eleven, open boxes below it, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e11_0",
+    "prompt": "thieves working fast inside a vault, prying open rows of small metal boxes with crowbars, bags filling up, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e11_1",
+    "prompt": "hourglass on the floor of a vault next to piles of open boxes, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e12_0",
+    "prompt": "firefighters standing in a bank lobby shrugging and leaving, while behind a wall in a cutaway view thieves wait silently, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e12_1",
+    "prompt": "fire engine driving away from a bank on a snowy afternoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e13_0",
+    "prompt": "men carrying large heavy sports bags across a dim underground parking garage, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e13_1",
+    "prompt": "powerful black estate sports car with tinted windows leaving a parking garage at night, headlights glowing, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e14_0",
+    "prompt": "bank customer entrance during the day, ordinary customers walking in, one hooded man with a scarf over his face passing unnoticed, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e14_1",
+    "prompt": "bank teller busy with paperwork, not noticing a hooded figure in the background, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e15_0",
+    "prompt": "vault floor covered with scattered objects, papers and open boxes, chemical puddles, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e15_1",
+    "prompt": "forensic team in white suits standing in a messy vault looking overwhelmed, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e16_0",
+    "prompt": "police officers staring at a round hole in a basement wall with flashlights, shocked cartoon expressions, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e16_1",
+    "prompt": "empty road at dawn with fresh tire tracks in the snow leading away, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e17_0",
+    "prompt": "piles of gold coins, gold bars, jewelry and banknotes spilling from small metal boxes, cartoon, warm light, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e17_1",
+    "prompt": "bank manager scratching his head in front of a wall of empty boxes, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e18_0",
+    "prompt": "mountain of cash and gold towering in a vault, dramatic, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e18_1",
+    "prompt": "crowd of worried people outside a closed bank in winter coats, some holding papers, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e19_0",
+    "prompt": "elderly woman sitting alone at a kitchen table looking at an empty small metal box, sad but gentle, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e19_1",
+    "prompt": "courtroom scene with a lawyer speaking and people listening, cartoon, warm tones, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e20_0",
+    "prompt": "thick report folder on a desk with a magnifying glass on top, cartoon, no readable text, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e20_1",
+    "prompt": "vault ceiling with old cameras covered by cloth, cartoon, dim light, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e21_0",
+    "prompt": "two security cameras on a vault wall, each covered with a piece of cloth, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e21_1",
+    "prompt": "scales of justice on a judge's desk, cartoon, warm lighting, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e22_0",
+    "prompt": "forensic scientist in a lab examining a shoe print and fingerprints under a lamp, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e22_1",
+    "prompt": "evidence bags lined up on a long table, numbered tags, cartoon, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e23_0",
+    "prompt": "montage collage of a door, a drill, open safe deposit boxes and a black car, cartoon, dramatic, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e23_1",
+    "prompt": "night skyline of a German town with Christmas lights, a lone black car driving into the distance, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e24_0",
+    "prompt": "silhouette of a masked thief standing in front of a huge open vault door, backlit, cartoon, mysterious, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   },
+   {
+    "id": "e24_1",
+    "prompt": "question mark made of gold coins on a dark velvet background, 2D cartoon illustration, flat colors, thick black outlines, rounded friendly characters, warm cinematic palette, storybook crime documentary style, modern day small German city in winter, no text, no letters, no watermark"
+   }
+  ]
+ },
+ "atlas_dubai": {
+  "tts": [
+   {
+    "id": "a00",
+    "text": "In the desert south of Dubai, an army of workers is building something no country has ever built. An airport so big it covers about twenty-seven square miles. Five times the size of the airport Dubai already has."
+   },
+   {
+    "id": "a01",
+    "text": "Five parallel runways. Four hundred aircraft gates. And, one day, room for two hundred and sixty million passengers a year. More than any airport on Earth handles today."
+   },
+   {
+    "id": "a02",
+    "text": "The price tag: about thirty-five billion dollars. And here is the strange part. Dubai already owns one of the busiest international airports in the world. So why build a new one... and then move everything there?"
+   },
+   {
+    "id": "a03",
+    "text": "In this video we'll answer three questions. Why is Dubai walking away from its own famous airport? How do you move hundreds of millions of people across an airport this big? And what happened when a war hit the region right in the middle of construction? Keep one number in mind: two hundred and sixty million. We'll come back to it."
+   },
+   {
+    "id": "a04",
+    "text": "If you love the biggest things humans are trying to build, subscribe to Atlas Works. Now, let's start with the airport Dubai already has."
+   },
+   {
+    "id": "a05",
+    "text": "Dubai International, known by its code D X B, is the world's busiest airport for international travel. It is the home of Emirates, and it turned a small desert city into a global crossroads between Europe, Asia and Africa."
+   },
+   {
+    "id": "a06",
+    "text": "But D X B has a problem. It has only two runways, and the city has grown all around it. Towers, highways and neighbourhoods press against the fence. There is simply nowhere left to expand."
+   },
+   {
+    "id": "a07",
+    "text": "So Dubai looked south. Far out in the desert, there was already a second airport: Al Maktoum International, part of a planned district called Dubai World Central. For years it sat mostly quiet. Its expansion had been delayed by the financial crisis of two thousand nine."
+   },
+   {
+    "id": "a08",
+    "text": "Then, on the twenty-eighth of April, twenty twenty-four, Dubai's ruler, Sheikh Mohammed bin Rashid Al Maktoum, made the announcement. A thirty-five billion dollar expansion. And within ten years, all of Dubai International's operations would move there."
+   },
+   {
+    "id": "a09",
+    "text": "In his words: Dubai will be the world's airport, its port, its urban hub and its new global centre. The renderings showed curving white terminals inspired by the traditional Bedouin tents of the Arabian Peninsula."
+   },
+   {
+    "id": "a10",
+    "text": "The plan comes in stages. The first phase is due to open in twenty thirty-two, with capacity for about one hundred and fifty million passengers a year. Later phases push that to two hundred and sixty million."
+   },
+   {
+    "id": "a11",
+    "text": "And there is a catch that makes this even harder. Dubai cannot simply switch off its old airport and wait. Until the move, D X B has to keep growing, squeezing extra capacity out of the same two runways with new technology and better ways of working. Two airports, one city, both under pressure at the same time."
+   },
+   {
+    "id": "a12",
+    "text": "And when moving day finally comes, it will not be one plane changing gates. It will be an entire hub: the home airline, dozens of foreign carriers, cargo operators, shops, hotels, thousands of workers and every road and rail link around them. All shifting dozens of kilometres south into the desert."
+   },
+   {
+    "id": "a13",
+    "text": "But an airport this big creates a new problem. The distances. Walking from one end to the other would take far too long. So Dubai is building a train under the airport."
+   },
+   {
+    "id": "a14",
+    "text": "In August twenty twenty-six, Mitsubishi Heavy Industries and India's Larsen and Toubro won the contract for an automated people mover: about fifty kilometres of track, nine stations and one hundred and sixty-five driverless vehicles. Mitsubishi says it will be the largest airport people mover in the world."
+   },
+   {
+    "id": "a15",
+    "text": "It is scheduled for completion in December twenty thirty-one, and the whole airport will then go through at least a year of testing before the first passengers arrive. Baggage systems, check-in, technology. Everything."
+   },
+   {
+    "id": "a16",
+    "text": "And then, in twenty twenty-six, came the twist. On the twenty-eighth of February, a regional war broke out in the Middle East. Airspace across the region closed. Flights were cancelled. Airlines pulled out."
+   },
+   {
+    "id": "a17",
+    "text": "The numbers were brutal. In the first nine months of twenty twenty-six, Dubai International handled fifty point four million passengers. That is twenty-eight percent fewer than the year before."
+   },
+   {
+    "id": "a18",
+    "text": "Any normal project would pause. Dubai did the opposite. On the twenty-sixth of November, Crown Prince Sheikh Hamdan announced around fifteen billion dollars in new construction contracts. Terminals, concourses, tunnels and power substations."
+   },
+   {
+    "id": "a19",
+    "text": "That brought the total awarded so far to roughly twenty-two billion dollars. Piling and groundworks are underway, and the airport's chief executive says the site is very much a live project."
+   },
+   {
+    "id": "a20",
+    "text": "Why keep going? Because Dubai is not building for this year. It is betting that air travel, and its position between continents, will be worth far more in the decades to come. And D X B traffic is already recovering, as airlines return."
+   },
+   {
+    "id": "a21",
+    "text": "Still, the risks are real. Two hundred and sixty million passengers a year is far more than any airport on Earth handles today. To fill it, Dubai needs the whole world to keep flying through the Gulf."
+   },
+   {
+    "id": "a22",
+    "text": "So let's go back to our number. Two hundred and sixty million. A city-sized airport in the desert, built in the middle of a war, for a future nobody can guarantee."
+   },
+   {
+    "id": "a23",
+    "text": "So what do you think? Is Al Maktoum the smartest bet in aviation history... or the world's most expensive empty terminal? Tell me in the comments, and I'll see you in the next one."
+   }
+  ],
+  "img": [
+   {
+    "id": "a00_0",
+    "prompt": "enormous airport construction site in a flat desert, hundreds of cranes and trucks, dust haze, aerial view at golden hour, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a00_1",
+    "prompt": "rows of construction workers in orange vests and hard hats walking across a vast desert building site, heat shimmer, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a01_0",
+    "prompt": "five long parallel runways stretching across the desert seen from high above, futuristic airport masterplan, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a01_1",
+    "prompt": "long row of wide-body airliners parked at a huge curved white terminal, sunset, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a02_0",
+    "prompt": "stacks of gold bars and dollar banknotes in front of an airport rendering, dramatic studio light, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a02_1",
+    "prompt": "busy modern international airport terminal at night with planes lined up, city skyline behind, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a03_0",
+    "prompt": "engineer in a white hard hat looking over a giant desert construction site with blueprints, low angle, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a03_1",
+    "prompt": "empty airport departure board area at dawn, quiet, cinematic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a04_0",
+    "prompt": "sunrise over the Dubai skyline with an airliner taking off in the foreground, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a05_0",
+    "prompt": "Dubai International Airport terminal with many Emirates style wide-body jets at gates, aerial daytime view, no logos, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a05_1",
+    "prompt": "world map style view from space at night showing glowing flight paths converging on the Arabian Gulf, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a06_0",
+    "prompt": "airport runway surrounded by dense city buildings and highways right up to the fence, aerial, hazy afternoon, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a06_1",
+    "prompt": "airliner on final approach low over apartment buildings and roads, telephoto, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a07_0",
+    "prompt": "lonely modern airport terminal and single control tower in a vast empty desert, few planes, wide shot, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a07_1",
+    "prompt": "quiet cargo aircraft parked on a huge empty apron in the desert, heat haze, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a08_0",
+    "prompt": "grand announcement stage with a huge screen showing an airport rendering, audience silhouettes, dramatic lighting, no text, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a08_1",
+    "prompt": "architectural model of a giant airport on a table under spotlights, people looking at it, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a09_0",
+    "prompt": "futuristic airport terminal with flowing white tent-like roof structures in the desert, photorealistic architectural visualization, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a09_1",
+    "prompt": "traditional Bedouin tent in the desert at sunset, warm light, cinematic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a10_0",
+    "prompt": "phased construction of a huge airport, half finished terminal structure with cranes, aerial view, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a10_1",
+    "prompt": "steel roof frame of a giant terminal being assembled, workers on scaffolding, golden hour, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a11_0",
+    "prompt": "busy airport apron at dusk with aircraft taxiing in a tight line, ground vehicles everywhere, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a11_1",
+    "prompt": "airport operations control room with large wall screens and staff monitoring flights, no readable text, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a12_0",
+    "prompt": "long convoy of airport ground vehicles and buses driving along a desert highway toward a new airport at dawn, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a12_1",
+    "prompt": "new highway and metro line under construction leading across the desert to a distant giant terminal, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a13_0",
+    "prompt": "very long airport concourse stretching to the horizon, tiny people walking, perspective, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a13_1",
+    "prompt": "underground tunnel construction beneath an airport apron, concrete walls, work lights, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a14_0",
+    "prompt": "sleek driverless automated people mover train in a clean underground airport station, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a14_1",
+    "prompt": "automated train guideway tunnel curving away, lights in a row, modern engineering, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a15_0",
+    "prompt": "huge automated baggage handling system with conveyor belts and suitcases, industrial, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a15_1",
+    "prompt": "rows of empty self check-in kiosks in a brand new terminal, gleaming floors, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a16_0",
+    "prompt": "airport departure hall with crowds of stranded travellers and cancelled flights screens glowing red, no readable text, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a16_1",
+    "prompt": "parked airliners lined up on an apron with no movement, stormy sky, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a17_0",
+    "prompt": "near-empty airport terminal with only a few travellers and long shadows, melancholic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a17_1",
+    "prompt": "falling line chart drawn in light over a dark airport runway, abstract, no numbers, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a18_0",
+    "prompt": "massive concrete foundation pour at night with floodlights and dozens of concrete mixer trucks, airport site, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a18_1",
+    "prompt": "construction cranes silhouetted against a desert sunset above giant terminal foundations, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a19_0",
+    "prompt": "piling rig drilling foundation piles into desert sand, workers nearby, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a19_1",
+    "prompt": "aerial view of a vast grid of foundations and rebar cages in the desert, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a20_0",
+    "prompt": "airliner taking off at sunset with a modern airport and desert behind, hopeful mood, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a20_1",
+    "prompt": "globe with glowing flight paths connecting Europe, Asia and Africa through the Gulf, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a21_0",
+    "prompt": "giant empty futuristic terminal with endless gates, a single traveller with a suitcase, dramatic scale, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a21_1",
+    "prompt": "aircraft circling over a desert airport under construction, wide cinematic shot, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a22_0",
+    "prompt": "completed futuristic mega airport at dusk with lights glowing across five runways, photorealistic visualization, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a22_1",
+    "prompt": "night aerial view of a huge illuminated airport complex in the desert, planes landing, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a23_0",
+    "prompt": "lone airliner parked at a huge white tent-like terminal at sunrise, desert dunes behind, cinematic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   },
+   {
+    "id": "a23_1",
+    "prompt": "split view of a crowded terminal and an empty terminal, photorealistic, photorealistic, cinematic documentary photograph, ultra detailed, dramatic natural light, sharp focus, Dubai United Arab Emirates desert, no text, no watermark"
+   }
+  ]
+ }
+}
