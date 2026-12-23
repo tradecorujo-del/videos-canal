@@ -57,3 +57,5 @@ Final: `ffmpeg -i master.mp4 -c:v libx264 -preset veryfast -crf 23 -maxrate 2600
 | 21/12/2026 | Atlas Works | Rogfast, el túnel submarino más profundo — 6:45 | atlas/videos/03-rogfast-deepest-tunnel.mp4 | https://youtu.be/vVjMFWU6bOk |
 | 22/12/2026 | EDG_Corsa | Robo de las joyas del Louvre (2025) — 6:27 | videos/30-las-joyas-del-louvre.mp4 | https://www.youtube.com/watch?v=ecAM028qMVQ |
 | 22/12/2026 | Atlas Works | Jeddah Tower, la torre de 1 km que vuelve a crecer — 5:45 | atlas/videos/04-jeddah-tower.mp4 | https://www.youtube.com/watch?v=kWIeUhrfl8Y (subido por Windsor, cuenta 246400, programado 14:30; Composio dio 429 por cuota diaria) |
+| 23/12/2026 | EDG_Corsa | Robo de Navidad en la Sparkasse de Gelsenkirchen (2025) — 6:37 | videos/31-el-robo-de-navidad.mp4 | https://www.youtube.com/watch?v=mTyYk-T7GSg (Windsor, cuenta 199851, programado 14:30) |
+| 23/12/2026 | Atlas Works | Al Maktoum, el aeropuerto de 35.000 M$ de Dubái — 5:47 | atlas/videos/05-dubai-mega-airport.mp4 | https://www.youtube.com/watch?v=iZWrKKxDNGo (subido por Windsor, cuenta 246400, programado 14:30; Composio dio 429 por cuota diaria) |
