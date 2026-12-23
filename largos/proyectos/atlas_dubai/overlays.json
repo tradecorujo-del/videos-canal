@@ -1,0 +1,56 @@
+{
+ "a00": {
+  "big": "27 SQ MI",
+  "small": "FIVE TIMES DUBAI INTERNATIONAL",
+  "at": 8.29,
+  "len": 5.0
+ },
+ "a01": {
+  "big": "260 MILLION",
+  "small": "PASSENGERS A YEAR",
+  "at": 7.07,
+  "len": 5.0
+ },
+ "a02": {
+  "big": "$35 BILLION",
+  "small": "PROJECT COST",
+  "at": 3.65,
+  "len": 5.0
+ },
+ "a08": {
+  "big": "28 APRIL 2024",
+  "small": "THE ANNOUNCEMENT",
+  "at": 4.98,
+  "len": 5.0
+ },
+ "a10": {
+  "big": "2032",
+  "small": "FIRST PHASE OPENS",
+  "at": 3.36,
+  "len": 5.0
+ },
+ "a14": {
+  "big": "50 KM",
+  "small": "DRIVERLESS TRAIN NETWORK",
+  "at": 7.66,
+  "len": 5.0
+ },
+ "a17": {
+  "big": "-28%",
+  "small": "DXB PASSENGERS, JAN–SEP 2026",
+  "at": 6.19,
+  "len": 5.0
+ },
+ "a18": {
+  "big": "$15 BILLION",
+  "small": "NEW CONTRACTS · NOV 2026",
+  "at": 7.27,
+  "len": 5.0
+ },
+ "a22": {
+  "big": "260 MILLION",
+  "small": "THE BET",
+  "at": 4.65,
+  "len": 5.0
+ }
+}

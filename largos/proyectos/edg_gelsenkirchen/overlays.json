@@ -1,0 +1,50 @@
+{
+ "e00": {
+  "big": "29/12/2025",
+  "small": "GELSENKIRCHEN · ALEMANIA",
+  "at": 3.81,
+  "len": 5.0
+ },
+ "e02": {
+  "big": "+3.000 CAJAS",
+  "small": "FORZADAS EN NAVIDAD",
+  "at": 2.65,
+  "len": 5.0
+ },
+ "e08": {
+  "big": "40 CM",
+  "small": "EL AGUJERO DEL MURO",
+  "at": 4.34,
+  "len": 5.0
+ },
+ "e10": {
+  "big": "27/12 · 10:45",
+  "small": "SE ABRE LA PRIMERA CAJA",
+  "at": 10.28,
+  "len": 5.0
+ },
+ "e16": {
+  "big": "2 DÍAS",
+  "small": "DE VENTAJA",
+  "at": 6.03,
+  "len": 5.0
+ },
+ "e18": {
+  "big": "150 MILLONES €",
+  "small": "RECLAMADOS POR LAS VÍCTIMAS",
+  "at": 4.11,
+  "len": 5.0
+ },
+ "e19": {
+  "big": "10.300 €",
+  "small": "SEGURO MÁXIMO POR CAJA",
+  "at": 6.15,
+  "len": 5.0
+ },
+ "e22": {
+  "big": "300 PISTAS",
+  "small": "Y NINGÚN DETENIDO",
+  "at": 6.41,
+  "len": 5.0
+ }
+}
