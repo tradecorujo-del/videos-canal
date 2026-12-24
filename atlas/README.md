@@ -14,3 +14,4 @@ Vídeos: 01 Huajiang (https://youtu.be/0iV3s8PIt3E), 02 The Line (https://youtu.
 03 Rogfast (https://youtu.be/vVjMFWU6bOk), público 21/12/2026. Desde el 21/12 el flujo diario está en ../largos/INSTRUCCIONES.md.
 04 Jeddah Tower (https://www.youtube.com/watch?v=kWIeUhrfl8Y), subido por Windsor (cuenta 246400) y programado 22/12/2026 14:30.
 05 Dubai Al Maktoum airport (https://www.youtube.com/watch?v=iZWrKKxDNGo), subido por Windsor (cuenta 246400) y programado 23/12/2026 14:30.
+06 Rogun Dam, Tajikistan (https://www.youtube.com/watch?v=KET7M-TKuyw), subido por Windsor (cuenta 246400) y programado 24/12/2026 14:30.
