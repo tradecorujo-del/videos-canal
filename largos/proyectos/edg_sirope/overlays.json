@@ -1,0 +1,50 @@
+{
+ "e00": {
+  "big": "JULIO 2012",
+  "small": "QUEBEC · CANADÁ",
+  "at": 2.92,
+  "len": 5.0
+ },
+ "e02": {
+  "big": "18,7 MILLONES $",
+  "small": "EN SIROPE DE ARCE",
+  "at": 10.44,
+  "len": 5.0
+ },
+ "e05": {
+  "big": "RESERVA ESTRATÉGICA",
+  "small": "DE SIROPE DE ARCE",
+  "at": 6.89,
+  "len": 5.0
+ },
+ "e13": {
+  "big": "200.000 $",
+  "small": "EN UNA CAJA DE ZAPATOS",
+  "at": 8.04,
+  "len": 5.0
+ },
+ "e17": {
+  "big": "+12 DETENIDOS",
+  "small": "DICIEMBRE DE 2012",
+  "at": 5.22,
+  "len": 5.0
+ },
+ "e19": {
+  "big": "8 AÑOS",
+  "small": "Y MÁS DE 9 MILLONES DE MULTA",
+  "at": 4.77,
+  "len": 5.0
+ },
+ "e21": {
+  "big": "TRIBUNAL SUPREMO",
+  "small": "MULTA DE +9 MILLONES",
+  "at": 6.32,
+  "len": 5.0
+ },
+ "e23": {
+  "big": "18,7 MILLONES $",
+  "small": "EN SIROPE ROBADO",
+  "at": 11.32,
+  "len": 5.0
+ }
+}

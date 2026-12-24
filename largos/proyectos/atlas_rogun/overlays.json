@@ -1,0 +1,62 @@
+{
+ "a00": {
+  "big": "335 METERS",
+  "small": "THE TALLEST DAM ON EARTH",
+  "at": 11.95,
+  "len": 5.0
+ },
+ "a01": {
+  "big": "ROGUN",
+  "small": "TAJIKISTAN",
+  "at": 1.7,
+  "len": 5.0
+ },
+ "a06": {
+  "big": "1976",
+  "small": "CONSTRUCTION BEGINS",
+  "at": 8.94,
+  "len": 5.0
+ },
+ "a10": {
+  "big": "'EVEN WARS'",
+  "small": "UZBEKISTAN, 2012",
+  "at": 6.63,
+  "len": 5.0
+ },
+ "a14": {
+  "big": "6 TURBINES",
+  "small": "2 ALREADY RUNNING",
+  "at": 5.46,
+  "len": 5.0
+ },
+ "a15": {
+  "big": "1,155 m",
+  "small": "ABOVE SEA LEVEL · AUG 2026",
+  "at": 7.03,
+  "len": 5.0
+ },
+ "a16": {
+  "big": "3,600+ MW",
+  "small": "PLANNED CAPACITY",
+  "at": 4.96,
+  "len": 5.0
+ },
+ "a18": {
+  "big": "$2.3 BILLION",
+  "small": "ONE CONTRACT · LOT 2",
+  "at": 7.99,
+  "len": 5.0
+ },
+ "a19": {
+  "big": "$650 MILLION",
+  "small": "WORLD BANK GRANTS",
+  "at": 7.32,
+  "len": 5.0
+ },
+ "a23": {
+  "big": "335 METERS",
+  "small": "TALLER THAN THE EIFFEL TOWER",
+  "at": 3.59,
+  "len": 5.0
+ }
+}
