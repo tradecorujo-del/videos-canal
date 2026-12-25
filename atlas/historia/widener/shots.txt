@@ -1,0 +1,127 @@
+#00
+olyrec .5,.6,1.0 "c=APRIL 14, 1912/a dinner at sea"
+titd .5,.55,1.05 "t=First-class dining on the Titanic, 1912. Library of Congress"
+capt fit "t=Captain Edward Smith of the Titanic"
+ice2 .5,.55 .5,.4
+oly2 .5,.55,1.0 .5,.55,1.4 "t=RMS Olympic, the Titanic's sister ship, 1911"
+#01
+titl .5,.6,1.0 .5,.55,1.25
+habs2 .5,.45,1.0 .5,.42,1.6 "c=110 ROOMS/Lynnewood Hall, Pennsylvania"
+#02
+habs3 .55,.45,1.0
+habs9 .5,.5,1.05
+habs7 .5,.5,1.1
+habs8 .5,.5,1.3 .5,.45,1.0
+#03
+habs5 .5,.7 .5,.25
+tboat1 .6,.6,1.0
+but .5,.5,1.05
+#04
+pab fit "t=Peter A. B. Widener, 1911"
+butc2 .5,.5,1.0
+pmark .5,.5,1.0 "t=Twelfth Street Market, Philadelphia, 1864"
+#05
+pcar .5,.5,1.0 col "t=Philadelphia streetcar, lithograph"
+ph1 .5,.6,1.0
+ph3 .5,.65,1.2 .5,.6,1.0 "t=Broad Street, Philadelphia"
+#06
+pabtown .5,.4,1.05 "t=Widener's first mansion, Broad Street, Philadelphia"
+pab .5,.3,1.0 .5,.25,1.3
+#07
+habs1 .5,.45,1.4 .5,.45,1.0
+habs4 .5,.35,1.1 "c=$8,000,000/built in two years"
+habs5 .5,.3,1.0 .5,.5,1.0
+#08
+habs2 .3,.42,2.0 .7,.42,2.0
+habs6 .5,.5,1.05 "c=55 BEDROOMS/and its own power plant"
+race .5,.5,1.0
+track .5,.5,1.05
+#09
+habs4 .45,.45,1.7 .5,.4,1.1 "c=DECEMBER 19, 1899/four hundred guests"
+habs8 .5,.55,1.5
+#10
+raph fit col "t=Raphael, The Small Cowper Madonna. Widener Collection, National Gallery of Art"
+mill .5,.5,1.0 col "t=Rembrandt, The Mill. Widener Collection"
+verm fit col "t=Vermeer, Woman Holding a Balance. Widener Collection"
+grec fit col "t=El Greco, Saint Martin and the Beggar. Widener Collection"
+#11
+joes fit "t=Mrs. Joseph Widener and her son"
+habs3 .6,.42,1.5 .55,.45,1.0
+#12
+ph3 .5,.45,1.1
+habs9 .5,.5,1.05
+#13
+lib1 .5,.55,1.1
+gore .5,.5,1.0 "t=Harvard College Library, before 1912"
+harv .3,.6,1.0 .7,.6,1.0
+bac2 .5,.3 .5,.5 col
+#14
+bac1 fit col "t=Francis Bacon, Essaies, 1598. Title page of the edition Harry bought"
+bac1 .5,.22,1.0 .5,.5,1.0 col
+titp .5,.5,1.05 "t=Promenade deck of the Titanic"
+#15
+capt .45,.16,1.0 .45,.12,1.25
+titv .5,.6,1.0
+ice1 .5,.35,1.3 .5,.3,1.0 "c=11:40 P.M."
+tboat1 .6,.5,1.4 .5,.5,1.0 "t=Titanic lifeboats, photographed from the Carpathia, April 15, 1912"
+#16
+tboat2 .5,.7,1.0 .4,.75,1.4
+bac1 .5,.2,1.2 col
+ice3 .5,.35 .5,.65
+#17
+toff2 .5,.6,1.0 "t=Waiting for news outside the White Star office, New York"
+tnews fit
+pab .5,.3,1.3 .5,.35,1.0
+habs1 .5,.45,1.1
+#18
+lib0 .5,.45,1.0 "c=JUNE 24, 1915/Harvard University"
+lib2 .5,.5,1.05
+lib46|lib0 .5,.5,1.0
+#19
+lib44|lib1 .5,.5,1.0
+lib1 .3,.5,1.2 .7,.5,1.1 "t=The Treasure Room, Widener Library, c. 1915"
+bac1 fit col
+lib1 .5,.35,1.5
+#20
+bilt .5,.6 .5,.35
+mira .5,.55,1.05 col "t=The family's other house, in Newport, Rhode Island"
+joem .5,.4 .5,.6
+habs9 .5,.6,1.3 .5,.5,1.0
+#21
+bell .5,.5,1.0 col "t=Bellini and Titian, The Feast of the Gods. Widener Collection"
+torr .5,.5,1.0 col "t=Manet, The Dead Toreador. Widener Collection"
+auc1 .5,.6,1.0
+auc4 .5,.6,1.05 "t=A furniture auction, 1937"
+#22
+habs2 .5,.42,1.3 .5,.42,1.0 "c=$130,000/with thirty-four acres"
+habs7 .4,.5,1.2
+#23
+habs4 .5,.4,1.0
+habs8 .5,.4,1.2 "c=1952/a seminary moves in"
+habs6 .6,.5,1.3
+#24
+habs5 .4,.35,1.3 .5,.55,1.0
+habs9 .7,.5,1.6
+auc3 .5,.5,1.0
+habs7 .6,.6,1.7 .5,.5,1.1
+#25
+sher fit
+habs3 .5,.7,1.0 .55,.45,1.1 "t=Lynnewood Hall. Historic American Buildings Survey"
+bilt .5,.5,1.2
+habs8 .5,.6,1.7 .5,.5,1.3
+#26
+lyn18|habs4 .5,.5,1.05 col
+auc4 .5,.6,1.3
+habs1 .5,.43,1.6 .5,.45,1.0 "c=$11,000,000/asking price, 2019"
+#27
+lyn18|habs2 .4,.5,1.2 col "t=Lynnewood Hall, 2025"
+habs5 .5,.75 .5,.4 "c=$9,000,000/June 2023"
+#28
+pab .5,.3,1.0
+mill .4,.4,1.3 .5,.5,1.0 col
+lib1 .5,.4,1.0
+bac1 .5,.2,1.0 .5,.25,1.3 col
+#29
+lyn18|habs4 .5,.5,1.0 col
+habs3 .55,.45,1.0
+habs2 .5,.43,1.5 .5,.45,1.0

@@ -1,0 +1,133 @@
+#00
+sbar .5,.5,1.0 "c=3 HOMES/nobody lived in them" "t=Santa Barbara, California"
+emp1 .5,.45,1.05 "t=Illustrative photo"
+cp1 .6,.4,1.0 .7,.35,1.3 col
+ck3 .5,.55,1.1
+#01
+hcor1 .5,.5,1.0 .4,.45,1.35
+hosp2 .5,.65 .5,.4
+hosp2 .65,.7,1.6 "c=20 YEARS/in a hospital room, by choice"
+#02
+mans1 .6,.25,1.5
+mans1 .5,.75 .5,.25 "c=121 ROOMS/Fifth Avenue, New York"
+mans2 .5,.35,1.2 .5,.45,1.0
+#03
+mans2 .6,.2,1.7 .5,.4,1.0
+girl4 .5,.4,1.0
+#04
+but7 .5,.5,1.1
+but6 .5,.5,1.0
+wire2 .5,.5,1.2 .5,.5,1.0
+sen2 fit "t=William Andrews Clark. Harris & Ewing, Library of Congress"
+#05
+vault .4,.5,1.0
+but1 .5,.4,1.0
+ck1 .5,.45,1.0 col "t=Clark's earlier mansion in Butte, Montana. Photo: Carol M. Highsmith"
+#06
+sen1 .5,.3,1.0 .5,.25,1.4
+sc2 .5,.55,1.0 "t=The United States Senate chamber, c. 1900"
+puck fit col "t=Puck magazine, 1901: “What a fuss they made about us!”"
+twain fit "t=Mark Twain"
+#07
+fav1 .5,.45,1.0 "t=Fifth Avenue, 1904"
+sen3 .5,.35,1.0
+#08
+gran2 .4,.4,1.1 "c=HE BOUGHT THE QUARRY/then the railroad, then the foundry"
+gran3 .4,.7,1.0 .7,.75,1.2
+found1 .5,.6,1.0 .5,.65,1.3
+carr2 .5,.5,1.0 "t=The marble quarries of Carrara, Italy"
+#09
+house9|astorball fit "t=Inside the Clark house: one of the art galleries" "t2=An art gallery in the Astor house, a rival on the same avenue"
+house10|astorball .5,.5,1.0 "t=The gallery organ in the Clark house, 1911" "t2=The Astor house gallery, 840 Fifth Avenue"
+house12|vhall fit "t=The grand staircase of the Clark house" "t2=The Vanderbilt house, 660 Fifth Avenue"
+house11|vand fit "t=The faience gallery" "t2=The Vanderbilt house, 660 Fifth Avenue"
+#10
+mans2 .55,.45,1.5 .5,.4,1.0 "c=$7,000,000/for one family house"
+barnum fit "t=P. T. Barnum"
+mans1 .6,.15,1.6 .6,.35,1.6
+#11
+sen1 fit "t=Senator Clark and his wife Anna, 1904"
+girl1 fit "t=Illustrative photo: two girls with their dolls, c. 1915"
+east2 .5,.6,1.1
+#12
+house6|vand fit "t=The dining room" "t2=A Fifth Avenue dining room of the same years"
+house14|vhall .5,.5,1.0 "t=The petit salon"
+ck4 .5,.5,1.05 .5,.35,1.2
+girl1 .5,.4,1.0 .5,.3,1.15
+#13
+titl .5,.6,1.0 .5,.7,1.3 "t=The Titanic before her launch, Belfast. Library of Congress"
+titp .5,.5,1.05
+#14
+camp .3,.4,1.0 .35,.45,1.3
+girl2 .5,.4 .5,.55 "t=Illustrative photo"
+mans1 .5,.3,1.0 .5,.3,1.35
+#15
+sen3 fit
+mans2 .5,.6,1.0 .5,.3,1.0 "c=$3,000,000/the price of a palace nobody wanted"
+#16
+wk1 .5,.5,1.05 "t=House wreckers at work in New York"
+mans1 .5,.45,1.4
+wk2 .6,.45,1.0 .7,.6,1.3
+#17
+corc3 .5,.55,1.0 "t=The Corcoran Gallery of Art, Washington"
+dance .6,.5,1.0 col "t=Edgar Degas, The Dance Class. From Clark's collection, now in the National Gallery of Art"
+rmus fit col "t=Rembrandt, Man with a Sheet of Music. From Clark's collection"
+fav2 .5,.6,1.0
+#18
+mans2 .5,.6,1.3 .5,.3,1.1
+sherry .5,.6 .5,.3
+night1 .5,.4,1.0 "t=Central Park, looking towards Fifth Avenue"
+#19
+girl3 .5,.4,1.2 "c=42 ROOMS/907 Fifth Avenue"
+girl1 .4,.6,1.7 .6,.55,1.5
+ckb .4,.6,1.0
+girl4 .6,.8,1.5 .5,.35,1.1
+#20
+sbar .3,.55,1.5 .5,.5,1.0
+cka .5,.5,1.05 col
+ck8 .5,.5,1.05 "c=$40,000 A MONTH/so that nothing would change"
+ck7 .5,.55,1.1
+#21
+emp1 .55,.45,1.6 .5,.5,1.0
+emp2 .5,.5,1.0
+#22
+night1 .5,.35,1.5 .5,.35,1.2 "c=1963"
+#23
+hcor1 .4,.45,1.4 .5,.5,1.0
+night2 .5,.5,1.0
+hosp1 .5,.5,1.2
+#24
+ward .5,.5,1.0
+cp3 .5,.5,1.0 col
+#25
+hosp2 .5,.4 .5,.65
+girl3 .55,.35,1.5
+hosp1 .4,.45,1.3 .5,.5,1.05 "c=$800 A DAY/for an ordinary room"
+hcor1 .5,.5,1.1
+#26
+ward .3,.6,1.5 .6,.6,1.3 "c=$31,000,000/in gifts to one nurse"
+vault .3,.5,1.4
+surr1 .5,.4,1.0
+#27
+emp2 .3,.4,1.4 .5,.5,1.05
+emp1 .5,.45,1.0
+ck6 .5,.5,1.05
+cp2 .5,.4,1.0 col
+#28
+hosp2 .5,.6,1.3
+night1 .5,.4,1.0 .5,.35,1.3
+#29
+surr1 .5,.5,1.3 .5,.45,1.0 "t=Surrogate's Court, Manhattan"
+surr2 .5,.6,1.05 col
+#30
+cp1 .7,.4,1.6 .6,.45,1.1 col
+sbar .5,.5,1.0 col "t=Santa Barbara, California"
+#31
+mans1 .5,.75 .5,.2
+ckc .5,.3 .5,.7 col
+sen1 .5,.25,1.3
+wk1 .5,.6,1.3
+#32
+hosp2 .55,.55,1.0 .55,.6,1.35
+night1 .5,.4,1.0
+mans2 .5,.4,1.0

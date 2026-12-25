@@ -15,3 +15,7 @@ Vídeos: 01 Huajiang (https://youtu.be/0iV3s8PIt3E), 02 The Line (https://youtu.
 04 Jeddah Tower (https://www.youtube.com/watch?v=kWIeUhrfl8Y), subido por Windsor (cuenta 246400) y programado 22/12/2026 14:30.
 05 Dubai Al Maktoum airport (https://www.youtube.com/watch?v=iZWrKKxDNGo), subido por Windsor (cuenta 246400) y programado 23/12/2026 14:30.
 06 Rogun Dam, Tajikistan (https://www.youtube.com/watch?v=KET7M-TKuyw), subido por Windsor (cuenta 246400) y programado 24/12/2026 14:30.
+07 Eastern State Penitentiary (https://www.youtube.com/watch?v=XvTNZtxzlGU), Windsor (246400), programado 26/12/2026 14:30.
+08 Mansión Clark / Huguette (https://www.youtube.com/watch?v=Qk58CPCQ5K8), Windsor (246400), programado 27/12/2026 14:30.
+09 Lynnewood Hall / Widener (https://www.youtube.com/watch?v=2XeGpeIEVKw), Windsor (246400), programado 28/12/2026 14:30.
+Los tres con el formato de atlas/historia/README.md. Miniaturas en atlas/miniaturas (hay que ponerlas a mano hasta verificar el canal).

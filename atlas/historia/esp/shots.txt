@@ -1,0 +1,132 @@
+#00
+p205997 .5,.8,1.0 .5,.3,1.0 "c=8 × 12 FEET/Philadelphia, Pennsylvania"
+p138371 .5,.5,1.0 .5,.5,1.25
+p205930 .6,.5,1.35 .6,.5,1.1
+#01
+p205958 .5,.75 .5,.35
+h56328 .5,.45,1.05
+hi13093 .5,.22,1.0 .5,.6,1.0
+#02
+x3b10967 .3,.45,1.25 .6,.5,1.05 "t=Eastern Penitentiary of Pennsylvania, engraving, 1829"
+h56353 .5,.4,1.05 "c=300+ PRISONS/copied this design"
+h56319 .5,.45,1.0
+#03
+p205938 .5,.7 .5,.4
+p205919 .5,.65,1.0 .5,.62,1.35
+p205864 .5,.55 .5,.3
+#04
+stocks .5,.35,1.0 .5,.75,1.0 "t=Pillory and whipping post. Library of Congress"
+y2 .3,.6,1.2 .65,.6,1.1 "t=Chestnut Street, Philadelphia. Lithograph, 1856"
+stocks .55,.25,1.5
+#05
+rush fit "t=Dr. Benjamin Rush"
+frank fit "t=Benjamin Franklin"
+p205999 .5,.7 .5,.35
+h56338 .5,.4,1.05
+h56320 .5,.4,1.0 "c=PENITENT/penitentiary"
+#06
+x01257 .7,.55,1.5 .5,.5,1.05 "t=Eastern Penitentiary, near Philadelphia. Lithograph, c. 1830"
+x3b05435 .5,.5,1.0 .5,.5,1.35
+x3b10967 .5,.5,1.5 .5,.5,1.1 "c=$780,000/final cost"
+#07
+x3b10967 .85,.5,1.8 .3,.5,1.5
+p205864 .5,.7 .5,.3 "c=30 FEET/height of the wall"
+p205900 .6,.6 .6,.3
+#08
+x3b05435 .5,.5,1.6 .5,.5,1.0 "t=The original plan: seven corridors, one centre"
+p138371 .5,.5,1.3 .5,.5,1.0
+#09
+p206000 .3,.75,1.3 .6,.65,1.1
+p205998 .5,.6 .5,.35
+h56330 .7,.5,1.2
+h56344 .5,.5,1.0
+#10
+h56347 .5,.25,1.6 .5,.4,1.0 "c=THE EYE OF GOD/a single skylight"
+h56324 .5,.35,1.05
+h56325 .5,.25 .5,.6
+#11
+p205917 .5,.75,1.0 .5,.55,1.2 "c=PRISONER No. 1/October 25, 1829"
+p205930 .3,.45,1.2 .6,.5,1.35
+p205972 .5,.65 .5,.35
+p205971 .5,.55,1.0 .6,.5,1.25
+#12
+h56327 .5,.5,1.05 "c=23 HOURS/a day in the cell"
+p205914 .5,.6 .5,.35
+p205996 .5,.65 .5,.2
+p138373 .5,.6 .5,.4
+#13
+h56359 .5,.5,1.05
+p205999 .25,.7,1.5 .4,.65,1.2
+h56329 .5,.5,1.1
+#14
+x05111 .5,.35,1.0 .5,.3,1.25 "t=The iron gag used at Eastern State. Print, c. 1835"
+h56342 .5,.5,1.0
+x05111 fit
+#15
+p205997 .6,.55 .6,.4
+x05111 .5,.45,1.6 .5,.25,1.4 "c=1833/Mathias Maccumsey"
+p205924 .5,.5,1.05
+#16
+boz fit "t=Charles Dickens, 1839"
+h56340 .5,.5,1.0
+dick2 .6,.5,1.6 .5,.5,1.05 "t=Charles Dickens in his study"
+p205960 .5,.65 .4,.5
+#17
+x3b05435 .5,.5,1.0 .5,.5,1.2 "c=300+ COPIES/around the world"
+p138372 .5,.65 .5,.45
+#18
+p205884 .5,.6,1.3 .5,.5,1.0
+h56354 .5,.5,1.05
+p205912 .5,.7 .5,.4
+#19
+x06282 .4,.5,1.0 "t=Prisoners at Eastern State during the First World War"
+p138372 .5,.4,1.0 .5,.5,1.3
+p205922 .5,.6 .5,.4
+#20
+p205930 .62,.5,1.6 .5,.5,1.0 "c=1929/cellblock eight"
+p205929 .5,.5,1.05
+p205931 .5,.7 .5,.4 "t=The cell known as Al Capone's cell. Historic American Buildings Survey"
+h56349 .5,.5,1.0
+#21
+h56323 .5,.6,1.4 .5,.45,1.0
+h56325 .5,.7 .5,.4 "t=Cellblock seven"
+p205971 .7,.5,1.4 .6,.5,1.1
+#22
+tunnel .32,.45,1.9 .32,.55,1.6 w=.8 col
+tunnel .38,.66,2.2 .75,.66,2.2 w=1.3 col
+tunnel .55,.6,1.25 .5,.5,1.0 w=1 col
+#23
+tunnel .84,.4,1.9 .82,.38,1.6 w=.8 col
+sut1 fit "t=Willie Sutton, photographed in 1966"
+p205864 .6,.6 .6,.35
+#24
+sut3 fit "t=Willie Sutton, 1966"
+p205909 .5,.6 .5,.35
+#25
+p205875 .5,.6 .5,.4
+p205918 .5,.6,1.0 .5,.55,1.25 "c=8 DAYS/on the run"
+p205919 .5,.65,1.3 .5,.65,1.0
+#26
+p205889 .5,.6 .5,.4 "c=30 TUNNELS/found inside the walls"
+p205901 .5,.6 .6,.3
+#27
+p205906 .5,.7 .5,.35 "c=142 YEARS/then the gate was locked"
+p205921 .5,.6 .5,.4
+#28
+p205895 .5,.5,1.0
+p205886 .5,.55,1.1
+p205894 .5,.6 .5,.35
+p205898 .5,.5,1.1
+h56332 .5,.4,1.0
+#29
+h56319 .5,.5,1.05 col "t=Eastern State today. Photo: Carol M. Highsmith, Library of Congress"
+h56330 .65,.5,1.1 col
+h56328 .5,.45,1.05 col
+#30
+h56353 .5,.4,1.05 col
+h56324 .5,.4,1.0 col
+h56320 .5,.35,1.0 col
+#31
+h56325 .5,.7 .5,.3 col
+h56347 .5,.5,1.1 .5,.25,1.4 col
+h56352 .5,.45,1.05 col
